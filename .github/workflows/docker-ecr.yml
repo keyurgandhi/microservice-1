@@ -26,7 +26,7 @@ jobs:
           java-version: '17'
 
       - name: Build with Maven
-        run: mvn -B clean package --file MS-1/pom.xml
+        run: mvn -B clean package --file pom.xml
 
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v2
